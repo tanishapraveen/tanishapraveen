@@ -18,7 +18,7 @@ A cybersecurity education and analysis platform designed to help people identify
 
 ## Research in progress
 
-### TACTIC-TRACE — Phishing-detection robustness
+### TACTIC-TRACE: Phishing-detection robustness
 
 Investigating how phishing-detection approaches respond to evolving and modified attacks.
 
@@ -26,7 +26,7 @@ Investigating how phishing-detection approaches respond to evolving and modified
 - Developing a taxonomy of webpage modifications and Python/Playwright workflows for reproducible feature extraction and evaluation.
 - Exploring detection reliability, false positives, and performance under changing attack conditions. Research is ongoing.
 
-### DigitalLife — Ecological early warning and adaptive measurement
+### DigitalLife: Ecological early warning and adaptive measurement
 
 Exploring whether machine learning can detect approaching collapse and select useful measurement times under a limited observation budget in simulated ecological systems. The experimental framework includes an ExtraTrees warning model, fitted Q-learning scheduling, baseline comparisons, and false-alarm calibration. Research is ongoing.
 
